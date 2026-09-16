@@ -56,8 +56,10 @@
 -->
 
 
-
+<!--
 ## Popular Repositories
+-->
+
 <!-- Thanks to https://github.com/anuraghazra/github-readme-stats 
 
 <a href="https://github.com/musil/vSphere_scripts">
@@ -87,12 +89,12 @@
 
 <br>
 <!-- Stats Counter --->
-<!-- Thanks to https://github.com/sagar-viradiya -->
+<!-- Thanks to https://github.com/sagar-viradiya 
 <p align="center">
   Visitor count<br>
   <img src="https://profile-counter.glitch.me/musil/count.svg" />
 </p>
-
+-->
 
 <!--
 **musil/musil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
