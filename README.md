@@ -18,7 +18,7 @@
   <img alt="Python" src="https://img.shields.io/badge/-python-yellow?style=flat-square&logo=python&logoColor=white"/>
   <img alt="Ansible" src="https://img.shields.io/badge/-ansible-red?style=flat-square&logo=ansible&logoColor=white"/>
 <br>
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=musil&count_private=true&show_icons=true">
+
 
 </p>
 <br>
@@ -41,13 +41,13 @@
 
 
 
-<!-- Top Language Dashboard -->
+<!-- Top Language Dashboard 
 
 <a href="https://github.com/musil">
 <img align="center" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=musil&theme=merko" />
 </a>
 
-
+-->
 
 <!-- Stats Dashboard - already shown above
 <a href="https://github.com/musil">
@@ -58,7 +58,7 @@
 
 
 ## Popular Repositories
-<!-- Thanks to https://github.com/anuraghazra/github-readme-stats -->
+<!-- Thanks to https://github.com/anuraghazra/github-readme-stats 
 
 <a href="https://github.com/musil/vSphere_scripts">
   <img align="center" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=musil&repo=vSphere_scripts&theme=radical" />
@@ -83,7 +83,7 @@
 <a href="https://github.com/musil/100DaysOfHomeLab2022">
   <img align="center" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=musil&repo=100DaysOfHomeLab2022&theme=radical" />
 </a>
-
+-->
 
 <br>
 <!-- Stats Counter --->
